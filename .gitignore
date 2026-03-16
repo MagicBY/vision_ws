@@ -1,0 +1,19 @@
+# ROS build artifacts
+build/
+devel/
+install/
+log/
+.catkin_workspace
+
+# Massive datasets and media
+*.bag
+*.mp4
+*.avi
+*.zip
+*.tar.gz
+
+# Compiled binaries and object files
+*.o
+*.so
+*.pyc
+__pycache__/

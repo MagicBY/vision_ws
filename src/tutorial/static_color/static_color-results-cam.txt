@@ -1,0 +1,20 @@
+Calibration results 
+====================
+Camera-system parameters:
+cam0 (/d435i/color/image_raw):
+    type: <class 'aslam_cv.libaslam_cv_python.EquidistantDistortedPinholeCameraGeometry'>
+    distortion: [ 0.31082904  0.89711245 -3.6840375   4.61556333] +- [0.0229669  0.22791175 0.89535848 1.1869712 ]
+    projection: [546.10024358 542.86449402 307.96658006 217.38711169] +- [3.52705585 3.44740693 0.84557019 1.13154793]
+    reprojection error: [-0.000001, -0.000000] +- [0.392530, 0.479164]
+
+
+
+Target configuration
+====================
+
+  Type: aprilgrid
+  Tags: 
+    Rows: 6
+    Cols: 6
+    Size: 0.088 [m]
+    Spacing 0.026399999999999996 [m]

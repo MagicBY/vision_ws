@@ -1,0 +1,8 @@
+cam0:
+  cam_overlaps: []
+  camera_model: pinhole
+  distortion_coeffs: [0.3108290435991994, 0.8971124482654566, -3.6840375033350807, 4.615563332307077]
+  distortion_model: equidistant
+  intrinsics: [546.1002435767283, 542.8644940233529, 307.96658006347917, 217.38711169071195]
+  resolution: [640, 480]
+  rostopic: /d435i/color/image_raw

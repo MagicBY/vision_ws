@@ -1,0 +1,53 @@
+%YAML:1.0
+
+imu0:
+  T_i_b:
+    - [1.0, 0.0, 0.0, 0.0]
+    - [0.0, 1.0, 0.0, 0.0]
+    - [0.0, 0.0, 1.0, 0.0]
+    - [0.0, 0.0, 0.0, 1.0]
+  # Values from allan plots
+  # https://github.com/rpng/ar_table_dataset
+  #accelerometer_noise_density: 0.0010382453726199955
+  #accelerometer_random_walk: 4.132785219723178e-05
+  #gyroscope_noise_density: 0.00010272083263292572
+  #gyroscope_random_walk: 1.1106223553679963e-06
+  # Inflated values (to account for unmodelled effects)
+  #  - white noise multiplied by 2
+  #  - bias random walk multiplied by 10
+  accelerometer_noise_density: 0.01066
+  accelerometer_random_walk: 0.00930
+  gyroscope_noise_density: 0.008449
+  gyroscope_random_walk: 0.000754
+  rostopic: /d435i/imu
+  time_offset: 0.0
+  update_rate: 200
+  # three different modes supported:
+  # "calibrated" (same as "kalibr"), "kalibr", "rpng"
+  model: "kalibr"
+  # how to get from Kalibr imu.yaml result file:
+  #   - Tw is imu0:gyroscopes:M:
+  #   - R_IMUtoGYRO: is imu0:gyroscopes:C_gyro_i:
+  #   - Ta is imu0:accelerometers:M:
+  #   - R_IMUtoACC not used by Kalibr
+  #   - Tg is imu0:gyroscopes:A:
+  Tw:
+    - [0.9775405743345192, 0.0, 0.0]
+    - [0.0033941058391828596, 0.9829204396887288, 0.0]
+    - [0.013312754495185222, -0.00507502796459647, 0.9988444288095586]
+  R_IMUtoGYRO:
+    - [0.9996990705225697, -0.022792565512693107, -0.009070135261436818]
+    - [0.02258087054108945, 0.9994851114231978, -0.022795094405709843]
+    - [0.009585023835010817, 0.022583423139733674, 0.9996990128620589]
+  Ta:
+    - [0.9952904538983467, 0.0, 0.0]
+    - [0.0061367918589785905, 1.006557640687271, 0.0]
+    - [0.014114245029714966, 0.03023873886424893, 0.9729180677548587]
+  R_IMUtoACC:
+    - [ 1.0, 0.0, 0.0 ]
+    - [ 0.0, 1.0, 0.0 ]
+    - [ 0.0, 0.0, 1.0 ]
+  Tg:
+    - [0.0005596139442287273, 0.002067657186549318, -0.00232681462554897]
+    - [0.0013461217209997742, -0.0009631744462944771, 0.0013047113465199365]
+    - [0.0011407829315811502, -0.0008687712071800318, 0.00025278256975306234]
